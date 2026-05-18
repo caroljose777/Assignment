@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Velocity Motors</title>
+
+    <style>
+        body{
+            font-family:Arial;
+            background:#111;
+            color:white;
+            margin:0;
+            text-align:center;
+        }
+
+        header{
+            background:red;
+            padding:20px;
+        }
+
+        nav a{
+            color:white;
+            margin:10px;
+            text-decoration:none;
+        }
+
+        .car-box{
+            background:#222;
+            width:300px;
+            margin:30px auto;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        img{
+            width:100%;
+            border-radius:10px;
+        }
+
+        button{
+            padding:10px 20px;
+            background:red;
+            color:white;
+            border:none;
+            margin-top:10px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:darkred;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Velocity Motors</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Cars</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="car-box">
+        <h2>Luxury Sports Car</h2>
+
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7">
+
+        <p>Experience speed and comfort with our premium cars.</p>
+
+        <button onclick="showMsg()">Book Now</button>
+    </div>
+
+    <script>
+        function showMsg(){
+            alert("Thanks for booking!");
+        }
+    </script>
+
+</body>
+</html>
